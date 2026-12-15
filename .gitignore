@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+/vendor/
+.phpunit.result.cache
+/scans/tmp/
+report/build/
+scans/*.log
+report/build/
